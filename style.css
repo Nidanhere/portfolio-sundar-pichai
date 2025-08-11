@@ -1,0 +1,541 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    scroll-behavior: smooth;
+}
+/* navbar */
+
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.navbar{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-family: "Audiowide", sans-serif;
+    color: white;
+    margin-left: 60px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+.navbar ul{
+    list-style-type: none;
+}
+.navbar ul li{
+     display: inline-block;
+     justify-content: space-around;
+     margin-left: 70px;
+}
+.navbar ul li a{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    font-family: "Anta", sans-serif;
+    font-size: 17px;
+}
+.navbar ul li a:hover{
+    color: orangered;
+}
+.Contact{
+    text-decoration: none;
+    font-family: "Anta", sans-serif;
+    border: 1px solid white;
+    border-style: none;
+    padding: 10px 30px 10px 30px;
+    background-color: white;
+    color: black;
+    margin-right: 70px;
+    margin-left: 100px;
+    font-size: 17px;
+}
+.Contact:hover{
+    background-color: orangered;
+    color: white;
+}
+#vision{
+    scroll-margin-top: 100px;
+}
+#career{
+    scroll-margin-top: 100px;
+}
+#about{
+    scroll-margin-top: 100px;
+}
+#home{
+    scroll-margin-top: 100px;
+}
+#testimonials{
+    scroll-margin-top: 100px;
+}
+#footer{
+    scroll-margin-top: 100px;
+}
+
+/* home */
+.bantext{
+    color: white;
+    margin-left: 100px;
+    font-size: 80px;
+    font-family: "Oxanium", sans-serif;
+    padding-top: 100px;
+}
+.bannerimg{
+    width: 600px;
+    height: auto;
+    margin-left: 50px;
+    border-radius: 5%;
+}
+.intro{
+    color: white;
+    text-align: left;
+    margin-left: 30px;
+    font-size: 18px;
+    font-family: "Sansation", sans-serif;  
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+   
+}
+.imgandinfo{
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 60px;
+    padding: 0 50px;
+}
+.introcontent{
+    flex: 1;
+}
+.button{
+    font-family: "Sansation", sans-serif;  
+    font-size: 18px;
+    color: black;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 30px;
+    border: 1px none white;
+    background: linear-gradient(to right,rgb(253, 253, 255)50%,rgb(255, 69, 0) 50%);
+    background-size: 200% 100%;
+    transition: all  .8s;    
+    padding: 10px 20px;
+    margin-top: 50px;
+}
+.button:hover{
+    background-position: right center;
+    color: white;
+}
+
+/* about */
+.about{
+    margin-top: 70px;
+}
+.abouthead{
+    color: white;
+    text-align: center;
+    font-family: "Anta", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+}
+.ab1{
+    display: flex;
+    margin-top: 70px;
+    align-items: center;
+    
+}
+.abtpara1{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 18px;
+    text-align: left;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-left: 100px;
+    margin-right: 40px;
+}
+.abtimg1{
+    width: 500px;
+    height: auto;
+    border-radius: 5%;
+    margin-right: 50px;
+}
+.ab2{
+    display: flex;
+    margin-top: 100px;
+    align-items: center;
+}
+.abtim2{
+    width: 500px;
+    height: auto;
+    border-radius: 5%;
+    margin-left: 100px;
+    margin-right: 40px;
+}
+.abtpara2{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 18px;
+    text-align: left;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-right: 50px;
+}
+.ab3{
+    margin-top: 100px;
+}
+.abtpara3{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin: 0 20%;
+}
+
+/* career */
+
+.career{
+    margin-top: 70px;
+}
+.careerhead{
+    color: white;
+    text-align: center;
+    font-family: "Anta", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+}
+.car1{
+    margin-top: 70px; 
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.carsub{
+    border-left: 3px solid rgba(255, 68, 0, 0.71);
+    padding: 10px 0 10px 10px;
+    color: orangered;
+    font-family: "Sansation", sans-serif;
+    font-size: 20px;
+    text-align: left;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    
+}
+.carpara{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 18px;
+    text-align: left;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    padding: 5px 0 100px 30px;
+}
+
+/* vision */
+.visionhead{
+    color: white;
+    font-family: "Oxanium", sans-serif;
+    font-size: 60px;
+    text-align: center;
+    letter-spacing: 2px;
+    line-height: 1.6;
+}
+.visionsubhead{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 2px;
+    line-height: 1.6;
+}
+.imgandpara{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+}
+.visionimg{
+    width: 50%;
+    height: auto;
+    margin-top: 80px;
+    margin-left: 10px;
+}
+.visionpara{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-top: 80px;
+    margin-right: 50px;
+    border-top: 4px solid rgba(255, 68, 0, 0.71);
+    padding-top: 40px;
+    border-bottom: 4px solid rgba(255, 68, 0, 0.71);
+    padding-bottom: 40px;
+}
+
+/* testimonials */
+.testimonials{
+    margin-top: 70px;
+}
+.testhead{
+    color: white;
+    text-align: center;
+    font-family: "Anta", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 240px;
+    text-align: center;
+    border-top: 4px solid rgba(255, 68, 0, 0.71);
+    border-bottom: 4px solid rgba(255, 68, 0, 0.71);
+}
+.cardimg{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.cardname{
+    color: black;
+    background-color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.6;
+}
+.title{
+  color: orangered;
+  background-color: white;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-family: "Sansation", sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+.details{
+    color: black;
+    background-color: white;
+    font-family: "Sansation", sans-serif;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* contact */
+.footer{
+    margin-top: 150px;
+}
+.footerhead{
+    color: white;
+    font-family: "Oxanium", sans-serif;
+    font-size: 60px;
+    text-align: center;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    border-top: 3px solid rgba(128, 127, 127, 0.71);
+    padding-top: 20px;
+}
+.logo2{
+    font-family: "Audiowide", sans-serif;
+    color: white;
+    margin-top: 100px;
+    text-decoration: none;
+    margin-right: 10px;
+    text-align: center;
+}
+.footdes{
+    color: white;
+    font-family: "Sansation", sans-serif;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+.footdiv{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+.footsubhead{
+    font-size: 28px;
+    text-align: left;
+    padding-bottom: 10px;
+    color: rgb(255, 69, 0);
+    font-family: "Sansation", sans-serif;
+}
+.parafoot{
+    padding: 5px;
+    font-size: 17px;
+    text-align: left;
+    font-weight: 500;
+    color: white;
+    font-family: "Sansation", sans-serif;
+}
+.parafoot a{
+    text-decoration: none;
+    color: white;
+}
+.copyright{
+    color: gray;
+    font-family: "Sansation", sans-serif;
+    text-align: center;
+    font-size: 15px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+/* media query */
+@media screen and (max-width:650px){
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 10%;
+    height: 30%;
+    }
+    .navbar ul li{
+     display: flex;
+     justify-content: space-around;
+     flex-direction: column;
+     margin-left: 70px;
+
+    }
+    .imgandinfo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .bannerimg{
+        width: 80%;
+        margin-left: 35%;
+    }
+    .intro{
+        margin-left: 30%;
+        text-align: center;
+    }
+    .ab1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .abtpara1{
+        margin-bottom: 50px;
+        margin-left: 35%;
+        text-align: center;
+    }.abtimg1{
+        margin-left: 35%;
+    }
+    .ab2{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .abtim2{
+        margin-left: 35%;
+        margin-bottom: 50px;
+        
+
+    }
+    .abtpara2{
+        margin-left: 35%;
+        text-align: center;
+    }
+    .abtpara3{
+        text-align: center;
+        margin-left: 36%;
+    }
+    .button{
+        margin-left: 35%;
+    }
+    .visionhead{
+         margin-left: 35%;
+         margin-bottom: 50px;
+    }
+    .visionsubhead{
+        margin-left: 35%;
+    }
+    .imgandpara{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .visionimg{
+        margin-left: 30%;
+        width: 400px;
+        height: auto;
+    }
+    .visionpara{
+        margin-left: 35%;
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        margin-left: 35%;
+    }
+    .testhead{
+        margin-left: 35%;
+    }
+    .footerhead{
+        margin-left: 35%;
+    }
+    .logo2{
+        margin-left: 35%;
+        margin-bottom: 30px;
+    }
+    .footdes{
+        margin-left: 35%;
+    }
+    .footdiv{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footsubhead{
+        margin-top: 50px;
+        margin-left: 50%;
+    }
+    .parafoot{
+        margin-left: 50%;
+    }
+    .copyright{
+        margin-left: 30%;
+    }
+    .careerhead{
+        margin-left: 30%;
+        text-align: center;
+    }
+}
